@@ -1,5 +1,6 @@
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.AspNetCore.Builder;
 
 namespace Catalog
 {
@@ -10,6 +11,11 @@ namespace Catalog
         {
             //Register the Catalog module services here.
             return services;
+        }
+
+        public static IApplicationBuilder UseCatalogModule(this IApplicationBuilder app)
+        {
+            return app;
         }
     }
 }
