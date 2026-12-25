@@ -27,3 +27,13 @@
 /Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/obj/Debug/net10.0/API.pdb
 /Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/obj/Debug/net10.0/API.genruntimeconfig.cache
 /Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/obj/Debug/net10.0/ref/API.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Basket.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Catalog.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Ordering.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Shared.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Catalog.pdb
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Basket.pdb
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Ordering.pdb
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Shared.pdb
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/obj/Debug/net10.0/API.csproj.AssemblyReference.cache
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/obj/Debug/net10.0/API.csproj.Up2Date

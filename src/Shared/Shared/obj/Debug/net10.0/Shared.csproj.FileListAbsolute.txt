@@ -1,0 +1,12 @@
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/bin/Debug/net10.0/Shared.deps.json
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/bin/Debug/net10.0/Shared.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/bin/Debug/net10.0/Shared.pdb
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/obj/Debug/net10.0/Shared.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/obj/Debug/net10.0/Shared.AssemblyInfoInputs.cache
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/obj/Debug/net10.0/Shared.AssemblyInfo.cs
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/obj/Debug/net10.0/Shared.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/obj/Debug/net10.0/Shared.sourcelink.json
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/obj/Debug/net10.0/Shared.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/obj/Debug/net10.0/refint/Shared.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/obj/Debug/net10.0/Shared.pdb
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/obj/Debug/net10.0/ref/Shared.dll

@@ -1,0 +1,16 @@
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/bin/Debug/net10.0/Catalog.deps.json
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/bin/Debug/net10.0/Catalog.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/bin/Debug/net10.0/Catalog.pdb
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/bin/Debug/net10.0/Shared.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/bin/Debug/net10.0/Shared.pdb
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/obj/Debug/net10.0/Catalog.csproj.AssemblyReference.cache
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/obj/Debug/net10.0/Catalog.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/obj/Debug/net10.0/Catalog.AssemblyInfoInputs.cache
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/obj/Debug/net10.0/Catalog.AssemblyInfo.cs
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/obj/Debug/net10.0/Catalog.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/obj/Debug/net10.0/Catalog.sourcelink.json
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/obj/Debug/net10.0/Catalog.csproj.Up2Date
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/obj/Debug/net10.0/Catalog.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/obj/Debug/net10.0/refint/Catalog.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/obj/Debug/net10.0/Catalog.pdb
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/obj/Debug/net10.0/ref/Catalog.dll

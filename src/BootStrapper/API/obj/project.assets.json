@@ -1,11 +1,86 @@
 {
   "version": 3,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "Basket/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Shared": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Basket.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Basket.dll": {}
+        }
+      },
+      "Catalog/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Shared": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Catalog.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Catalog.dll": {}
+        }
+      },
+      "Ordering/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Shared": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Ordering.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Ordering.dll": {}
+        }
+      },
+      "Shared/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/Shared.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Shared.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "Basket/1.0.0": {
+      "type": "project",
+      "path": "../../Modules/Basket/Basket/Basket.csproj",
+      "msbuildProject": "../../Modules/Basket/Basket/Basket.csproj"
+    },
+    "Catalog/1.0.0": {
+      "type": "project",
+      "path": "../../Modules/Catalog/Catalog/Catalog.csproj",
+      "msbuildProject": "../../Modules/Catalog/Catalog/Catalog.csproj"
+    },
+    "Ordering/1.0.0": {
+      "type": "project",
+      "path": "../../Modules/Ordering/Ordering/Ordering.csproj",
+      "msbuildProject": "../../Modules/Ordering/Ordering/Ordering.csproj"
+    },
+    "Shared/1.0.0": {
+      "type": "project",
+      "path": "../../Shared/Shared/Shared.csproj",
+      "msbuildProject": "../../Shared/Shared/Shared.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "Basket >= 1.0.0",
+      "Catalog >= 1.0.0",
+      "Ordering >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "/Users/user/.nuget/packages/": {}
@@ -31,7 +106,17 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/Basket.csproj": {
+              "projectPath": "/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/Basket.csproj"
+            },
+            "/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/Catalog.csproj": {
+              "projectPath": "/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Catalog/Catalog/Catalog.csproj"
+            },
+            "/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Ordering/Ordering/Ordering.csproj": {
+              "projectPath": "/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Ordering/Ordering/Ordering.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

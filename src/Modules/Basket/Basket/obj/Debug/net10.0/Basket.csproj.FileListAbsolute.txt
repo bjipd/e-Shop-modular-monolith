@@ -1,0 +1,16 @@
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/bin/Debug/net10.0/Basket.deps.json
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/bin/Debug/net10.0/Basket.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/bin/Debug/net10.0/Basket.pdb
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/bin/Debug/net10.0/Shared.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/bin/Debug/net10.0/Shared.pdb
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/obj/Debug/net10.0/Basket.csproj.AssemblyReference.cache
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/obj/Debug/net10.0/Basket.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/obj/Debug/net10.0/Basket.AssemblyInfoInputs.cache
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/obj/Debug/net10.0/Basket.AssemblyInfo.cs
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/obj/Debug/net10.0/Basket.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/obj/Debug/net10.0/Basket.sourcelink.json
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/obj/Debug/net10.0/Basket.csproj.Up2Date
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/obj/Debug/net10.0/Basket.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/obj/Debug/net10.0/refint/Basket.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/obj/Debug/net10.0/Basket.pdb
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/obj/Debug/net10.0/ref/Basket.dll
