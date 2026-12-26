@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "Eo1KBkB489Y=",
+  "dgSpecHash": "/r6/1SNXRjM=",
   "success": true,
   "projectFilePath": "/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Modules/Basket/Basket/Basket.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/Users/user/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512"
+  ],
   "logs": []
 }
