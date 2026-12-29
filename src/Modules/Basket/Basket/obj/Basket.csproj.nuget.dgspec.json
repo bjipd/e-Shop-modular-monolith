@@ -385,6 +385,10 @@
               "target": "Package",
               "version": "[12.2.0, )"
             },
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.5.0, )"
+            },
             "MediatR.Contracts": {
               "target": "Package",
               "version": "[2.0.1, )"
