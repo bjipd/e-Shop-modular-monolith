@@ -44,7 +44,6 @@ namespace Catalog.Products.Models
             Category = category;
             Description = description;
             ImageFile = imageFile;
-            Price = price;
 
             //if price changes raise Product price changed event 
             if(Price != price)
