@@ -130,3 +130,5 @@
 /Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 /Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Microsoft.VisualStudio.SolutionPersistence.dll
 /Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/MediatR.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Mapster.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Mapster.Core.dll
