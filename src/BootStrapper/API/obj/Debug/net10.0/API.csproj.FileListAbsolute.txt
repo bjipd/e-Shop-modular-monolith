@@ -132,3 +132,6 @@
 /Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/MediatR.dll
 /Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Mapster.dll
 /Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Mapster.Core.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Carter.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/bin/Debug/net10.0/Carter.Analyzers.dll
+/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/BootStrapper/API/obj/Debug/net10.0/API.MvcApplicationPartsAssemblyInfo.cs
