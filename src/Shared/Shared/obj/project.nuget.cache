@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "Q6lo8V7qhRQ=",
+  "dgSpecHash": "6v/OAnJ3msk=",
   "success": true,
   "projectFilePath": "/Users/user/Desktop/MyDotnetApps/e-Shop-modular-monolith/src/Shared/Shared/Shared.csproj",
   "expectedPackageFiles": [
+    "/Users/user/.nuget/packages/carter/10.0.0/carter.10.0.0.nupkg.sha512",
+    "/Users/user/.nuget/packages/carter.analyzers/10.0.0/carter.analyzers.10.0.0.nupkg.sha512",
     "/Users/user/.nuget/packages/fluentvalidation/12.2.0/fluentvalidation.12.2.0.nupkg.sha512",
     "/Users/user/.nuget/packages/fluentvalidation.dependencyinjectionextensions/12.2.0/fluentvalidation.dependencyinjectionextensions.12.2.0.nupkg.sha512",
     "/Users/user/.nuget/packages/humanizer.core/2.14.1/humanizer.core.2.14.1.nupkg.sha512",
