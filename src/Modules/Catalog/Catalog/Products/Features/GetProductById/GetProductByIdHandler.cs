@@ -1,0 +1,22 @@
+
+namespace Catalog.Products.Features.GetProductById
+{
+    public record GetProductByIdQuery(Guid Id) : IQuery<GetProductByIdResult>;
+    public record GetProductByIdResult(ProductDto Dto);
+    public class GetProductByIdHandler(CatalogDbContext dbContext)
+    : IQueryHandler<GetProductByIdQuery, GetProductByIdResult>
+    {
+        public async Task<GetProductByIdResult> Handle(GetProductByIdQuery query, CancellationToken cancellationToken)
+        {
+            //query db
+            //map to dto 
+            //return result
+            var product = await dbContext.Products.AsNoTracking().SingleOrDefaultAsync(p => p.Id == query.Id, cancellationToken) 
+            ?? throw new Exception($"Product not found: {query.Id}");
+            
+            var productDto = product.Adapt<ProductDto>();
+
+            return new GetProductByIdResult(productDto);
+        }
+    }
+}

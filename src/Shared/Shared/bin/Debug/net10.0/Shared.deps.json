@@ -9,6 +9,7 @@
       "Shared/1.0.0": {
         "dependencies": {
           "FluentValidation.DependencyInjectionExtensions": "12.2.0",
+          "Mapster": "10.0.16",
           "MediatR": "12.5.0",
           "MediatR.Contracts": "2.0.1",
           "Microsoft.EntityFrameworkCore": "10.0.0",
@@ -43,6 +44,25 @@
           "lib/net6.0/Humanizer.dll": {
             "assemblyVersion": "2.14.0.0",
             "fileVersion": "2.14.1.48190"
+          }
+        }
+      },
+      "Mapster/10.0.16": {
+        "dependencies": {
+          "Mapster.Core": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Mapster.dll": {
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.16.0"
+          }
+        }
+      },
+      "Mapster.Core/10.0.16": {
+        "runtime": {
+          "lib/netstandard2.0/Mapster.Core.dll": {
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.16.0"
           }
         }
       },
@@ -681,6 +701,20 @@
       "sha512": "sha512-lQKvtaTDOXnoVJ20ibTuSIOf2i0uO0MPbDhd1jm238I+U/2ZnRENj0cktKZhtchBMtCUSRQ5v4xBCUbKNmyVMw==",
       "path": "humanizer.core/2.14.1",
       "hashPath": "humanizer.core.2.14.1.nupkg.sha512"
+    },
+    "Mapster/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7UymPkEbQ7nPJgXdMm3ZOqHM+9BFkp9K9bgQ9lOJqfa9ZNQLo4bdphEwVLivazBeh6RsvhEzFd+hi9qWkmgaYA==",
+      "path": "mapster/10.0.16",
+      "hashPath": "mapster.10.0.16.nupkg.sha512"
+    },
+    "Mapster.Core/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-cnYE/b4H12sYynznTJOwthVTRJXiKSQN7wrxL+U1s64d3v1qeLkz5b+iVVVxLXsNYzDUSf+0ubFfDtYr8Fz8ig==",
+      "path": "mapster.core/10.0.16",
+      "hashPath": "mapster.core.10.0.16.nupkg.sha512"
     },
     "MediatR/12.5.0": {
       "type": "package",
