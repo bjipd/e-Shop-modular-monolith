@@ -5,7 +5,7 @@ namespace Catalog.Products.Features.GetProducts
     public record GetProductsResult(IEnumerable<ProductDto> Dtos);
     public class GetProductsHandler(CatalogDbContext db) : IQueryHandler<GetProductsQuery, GetProductsResult>
     {
-        public async Task<GetProductsResult> Handle(GetProductsQuery request, CancellationToken cancellationToken)
+        public async Task<GetProductsResult> Handle(GetProductsQuery query, CancellationToken cancellationToken)
         {
             //Get products using dbcontext 
             //Using results 
