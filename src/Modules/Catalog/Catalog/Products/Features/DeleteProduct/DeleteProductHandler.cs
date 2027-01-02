@@ -21,7 +21,7 @@ namespace Catalog.Products.Features.DeleteProduct
 
             context.Products.Remove(product);
 
-            await context.SaveChangesAsync();
+            await context.SaveChangesAsync(cancellationToken);
 
             return new DeleteProductResult(true);
         }

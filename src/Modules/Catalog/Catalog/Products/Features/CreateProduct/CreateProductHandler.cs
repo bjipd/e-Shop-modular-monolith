@@ -1,10 +1,9 @@
 
 namespace Catalog.Products.Features.CreateProduct
 {
-    //This class represents our mediatr and business logic operation
+    //This class represents our create command handler and business logic operation
 
     public record CreateProductCommand(ProductDto Product): ICommand<CreateProductResult>;
-     
     public record CreateProductResult(Guid Id);
     public class CreateProductHandler(CatalogDbContext context) 
     : ICommandHandler<CreateProductCommand, CreateProductResult>

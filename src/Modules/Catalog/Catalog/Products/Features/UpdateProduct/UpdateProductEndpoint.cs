@@ -9,6 +9,7 @@ namespace Catalog.Products.Features.UpdateProduct
         {
             app.MapPut("/products", async (UpdateProductRequest request, ISender sender) =>
             {
+                //See CreateProductEndpoint for comments, as they are almost same algorithm
                 var command = request.Adapt<UpdateProductCommand>();
                 var result = await sender.Send(command);
                 var response = result.Adapt<UpdateProductResponse>();
